@@ -1,0 +1,6 @@
+stanza
+gensim
+numpy
+pandas
+matplotlib
+scikit-learn
