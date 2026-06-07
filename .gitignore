@@ -1,24 +1,20 @@
-glove.6B.100d.txt
-word_vectors_cluster.png
-
+# Python generated files
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-build/
-dist/
-*.egg-info/
-.eggs/
 
+# Local environments and caches
 .venv/
-venv/
-env/
-ENV/
+.lab4_report_render/
 
-.idea/
-.vscode/
-*.swp
+# Downloaded models and datasets
+glove*.txt
+
+# Generated experiment outputs
+lab*_results.txt
+lab*_comparison.txt
+lab*_metrics.csv
+word_vectors*.png
+
+# VS Code Code Runner temporary files
+tempCodeRunnerFile.py
 .DS_Store
-
-stanza_resources/
